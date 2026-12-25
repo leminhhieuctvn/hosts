@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
 ! Title: leminhhieuctvn combined list
 ! Version: lastest
-! Last modified: 2026-12-25 15:29:10 UTC
+! Last modified: 2026-12-25 21:07:07 UTC
 ! Expires: 4 hours (update frequency)
 !
 
@@ -52148,8 +52148,6 @@ hopphim.online##.items-end.flex-col.flex.z-\[9998\].right-4.fixed
 hopphim.online##.max-\[1023px\]\:pb-\[5rem\].gap-2.flex-col.flex.z-50.right-4.left-4.bottom-4.fixed
 hopphim.online##iframe.aspect-video.z-30:style(pointer-events:auto! important)
 hops.id##div[class^="ads"]
-horikoshi-iin.com###popup-ad-box
-horikoshi-iin.com##.banner-ad
 hormuz.data-tracking.net##+js(nostif, offsetHeight)
 hornetapp.com,hornet.com##.conversation-item--sponsored
 hornoxe.com##.ivycat-post:has(a[href^="https://www.amazon.de/"])
@@ -72636,8 +72634,8 @@ rophimz.*##+js(set-session-storage-item, ads-clicked-under-last-click, 11)
 rophimz.*##+js(trusted-override-element-method, HTMLAnchorElement.prototype.click, a[target="_blank"][rel*="sponsored"])
 rophimz.*##+js(trusted-set-session-storage-item, shopee-ads-clicked, $now$)
 rophimz.*##+js(trusted-set-session-storage-item, shopee-ads-last-click, $now$)
-rophimz.cat,mamphim.space,rophim1.space##.sspp-area
-rophimz.cat,motphimz.to,phimmoic.vc##+js(aeld, click, ads)
+rophimz.org.uk,mamphim.space,rophim1.space##.sspp-area
+rophimz.org.uk,motphimz.to,phimmoic.vc##+js(aeld, click, ads)
 rosefile.net##+js(acs, document.addEventListener, nextFunction)
 rosefile.net##+js(no-window-open-if)
 roseindia.net##.col-md-4
@@ -76201,6 +76199,7 @@ sourceforge.net##body > div[id^="mongo"]
 sourceforge.net##body [id][data-banner-name]:not(#style_important)
 sourceforge.net##body [id^="vibe-main-row"]:not(#style_important)
 sourceforge.net##section.m-project-search-results > ul.projects > li.nel:not([itemprop])
+sourceforge.net##section[data-region="auth0"]
 sourceforge.net#?#aside.m-sidebar-widget > .as-header:has-text(Featured)
 sourceforge.net,freepik.com##div[data-id^="div-gpt-ad-"]
 sourds.net##.jeg_viewport + div[id][class*=" "]
@@ -83663,6 +83662,8 @@ unsplash.com##figure[itemprop="image"]:has(div[class*="sponsorLabelContainer-"])
 unsurcoenlasombra.com##+js(aopr, google_jobrunner)
 untapped.gg##[style*="min-height: 90px; box-sizing: content-box;"]
 unuudur.mn##.banner-top
+uoconnor.com###popup-ad-box
+uoconnor.com##.banner-ad
 uol.com.br##+js(set, __configuredDFPTags, {})
 uol.com.br##+js(set, UOLPD, {})
 uol.com.br##+js(set, UOLPD.dataLayer, {})
@@ -88005,7 +88006,7 @@ x-x-x.video##+js(rmnt, script, decodeURIComponent)
 x.chinav.sex###cashfit-banner-host
 x.chinav.sex##.adbox
 x.chinav.sex##.banner-container
-x.com##+js(json-prune, $.data..["entries"\,"items"][?(@.*["content"\,"itemContent"].*["ad_metadata_container"\,"adMetadataContainer"\,"advertiser_results"])])
+x.com##+js(json-prune, $.data..["entries"\,"items"][?(@.*["content"\,"itemContent"].*["ad_metadata_container"\,"adMetadataContainer"\,"advertiser_results"\,"advertiserResults"])])
 x.com##+js(json-prune, data.*.home_timeline_urt.instructions.*.entries.[-].content.*.*.advertiser_results data.*.home_timeline_urt.instructions.*.entries.[-].content.*.*.advertiserResults data.threaded_conversation_with_injections_v2.instructions.*.entries.*.content.items.[-].item.*.*.advertiser_results data.threaded_conversation_with_injections_v2.instructions.*.entries.*.content.items.[-].item.*.*.advertiserResults data.search_by_raw_query.search_timeline.timeline.instructions.*.entries.[-].content.*.*.advertiser_results data.search_by_raw_query.search_timeline.timeline.instructions.*.entries.[-].content.*.*.advertiserResults)
 x.com##+js(no-fetch-if, api.x.com/1.1/session/update.json method:POST)
 x.com##+js(no-fetch-if, method:/POST/i timeline.json)
@@ -95699,7 +95700,7 @@ zzztube.com,videoporn.tube##.b-random-column
 ||ads.betfair.com^
 ||ads.betweendigital.com^
 ||ads.bidspotter.co.uk^
-||ads.bizwd.net^$image,domain=horikoshi-iin.com
+||ads.bizwd.net^$image,domain=uoconnor.com
 ||ads.cavalier-romand.ch^
 ||ads.cc^$third-party
 ||ads.cdn.bndlapi.com^
@@ -153233,7 +153234,7 @@ zzztube.com,videoporn.tube##.b-random-column
 ||ropesprebillbeheld.cyou^
 ||ropesscrapeboutique.com^
 ||rophim1.space^*.gif$~third-party
-||rophimz.cat^*.gif,~third-party
+||rophimz.org.uk^*.gif,~third-party
 ||ropiesteulerraspish.cfd^
 ||ropkklzxoywtc.space^
 ||roplochscreve.click^
